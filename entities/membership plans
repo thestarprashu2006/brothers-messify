@@ -1,0 +1,53 @@
+{
+  "name": "MembershipPlan",
+  "type": "object",
+  "properties": {
+    "plan_name": {
+      "type": "string",
+      "description": "Name of the membership plan"
+    },
+    "price": {
+      "type": "number",
+      "description": "Price in currency units"
+    },
+    "duration_days": {
+      "type": "number",
+      "description": "Duration of the plan in days"
+    },
+    "description": {
+      "type": "string",
+      "description": "Description of the plan"
+    },
+    "is_active": {
+      "type": "boolean",
+      "default": true,
+      "description": "Whether the plan is currently active"
+    },
+    "color": {
+      "type": "string",
+      "description": "Theme color for the plan card"
+    },
+    "allowed_meals": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "breakfast",
+          "lunch",
+          "dinner"
+        ]
+      },
+      "description": "Which meals are included in this plan",
+      "default": [
+        "breakfast",
+        "lunch",
+        "dinner"
+      ]
+    }
+  },
+  "required": [
+    "plan_name",
+    "price",
+    "duration_days"
+  ]
+}

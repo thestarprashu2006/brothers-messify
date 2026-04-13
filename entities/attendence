@@ -1,0 +1,53 @@
+{
+  "name": "Attendance",
+  "type": "object",
+  "properties": {
+    "student_profile_id": {
+      "type": "string",
+      "description": "ID of the student profile"
+    },
+    "student_name": {
+      "type": "string",
+      "description": "Name of the student"
+    },
+    "student_email": {
+      "type": "string",
+      "description": "Email of the student"
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "description": "Date of attendance"
+    },
+    "time": {
+      "type": "string",
+      "description": "Time of attendance marking"
+    },
+    "meal_type": {
+      "type": "string",
+      "enum": [
+        "breakfast",
+        "lunch",
+        "dinner"
+      ],
+      "description": "Which meal this attendance is for"
+    },
+    "plan_name": {
+      "type": "string",
+      "description": "Membership plan at time of attendance"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "present",
+        "verified"
+      ],
+      "default": "present",
+      "description": "Attendance status"
+    }
+  },
+  "required": [
+    "student_profile_id",
+    "date"
+  ]
+}

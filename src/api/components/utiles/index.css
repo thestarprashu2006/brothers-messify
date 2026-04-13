@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-heading: 'Outfit', sans-serif;
+    --font-body: 'Inter', sans-serif;
+
+    --background: 260 20% 97%;
+    --foreground: 260 30% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 260 30% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 260 30% 10%;
+    --primary: 263 70% 50%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 260 30% 95%;
+    --secondary-foreground: 263 50% 30%;
+    --muted: 260 20% 94%;
+    --muted-foreground: 260 10% 45%;
+    --accent: 280 60% 55%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 260 20% 90%;
+    --input: 260 20% 90%;
+    --ring: 263 70% 50%;
+    --chart-1: 263 70% 50%;
+    --chart-2: 280 60% 55%;
+    --chart-3: 240 50% 60%;
+    --chart-4: 300 50% 60%;
+    --chart-5: 320 60% 55%;
+    --radius: 0.75rem;
+    --sidebar-background: 263 50% 12%;
+    --sidebar-foreground: 260 20% 95%;
+    --sidebar-primary: 263 70% 60%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 263 40% 20%;
+    --sidebar-accent-foreground: 260 20% 95%;
+    --sidebar-border: 263 30% 20%;
+    --sidebar-ring: 263 70% 50%;
+  }
+
+  .dark {
+    --background: 263 50% 6%;
+    --foreground: 260 20% 95%;
+    --card: 263 40% 10%;
+    --card-foreground: 260 20% 95%;
+    --popover: 263 40% 10%;
+    --popover-foreground: 260 20% 95%;
+    --primary: 263 70% 60%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 263 30% 15%;
+    --secondary-foreground: 260 20% 90%;
+    --muted: 263 30% 15%;
+    --muted-foreground: 260 15% 60%;
+    --accent: 280 60% 55%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 263 30% 18%;
+    --input: 263 30% 18%;
+    --ring: 263 70% 60%;
+    --chart-1: 263 70% 60%;
+    --chart-2: 280 60% 55%;
+    --chart-3: 240 50% 60%;
+    --chart-4: 300 50% 60%;
+    --chart-5: 320 60% 55%;
+    --sidebar-background: 263 50% 8%;
+    --sidebar-foreground: 260 20% 95%;
+    --sidebar-primary: 263 70% 60%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 263 40% 15%;
+    --sidebar-accent-foreground: 260 20% 95%;
+    --sidebar-border: 263 30% 15%;
+    --sidebar-ring: 263 70% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground font-body;
+  }
+}
+
+@layer utilities {
+  .font-heading {
+    font-family: var(--font-heading);
+  }
+  .font-body {
+    font-family: var(--font-body);
+  }
+  .glass {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+  }
+  .glass-dark {
+    background: rgba(88, 28, 135, 0.15);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(139, 92, 246, 0.2);
+  }
+  .glow-purple {
+    box-shadow: 0 0 20px rgba(139, 92, 246, 0.3), 0 0 60px rgba(139, 92, 246, 0.1);
+  }
+  .glow-green {
+    box-shadow: 0 0 20px rgba(34, 197, 94, 0.4), 0 0 60px rgba(34, 197, 94, 0.15);
+  }
+  .glow-red {
+    box-shadow: 0 0 20px rgba(239, 68, 68, 0.4), 0 0 60px rgba(239, 68, 68, 0.15);
+  }
+  .text-gradient {
+    background: linear-gradient(135deg, hsl(263, 70%, 50%), hsl(280, 60%, 55%));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .bg-mesh {
+    background-image: 
+      radial-gradient(at 40% 20%, rgba(139, 92, 246, 0.15) 0px, transparent 50%),
+      radial-gradient(at 80% 0%, rgba(167, 139, 250, 0.1) 0px, transparent 50%),
+      radial-gradient(at 0% 50%, rgba(139, 92, 246, 0.08) 0px, transparent 50%),
+      radial-gradient(at 80% 80%, rgba(192, 132, 252, 0.1) 0px, transparent 50%);
+  }
+}

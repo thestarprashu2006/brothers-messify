@@ -1,0 +1,88 @@
+{
+  "name": "StudentProfile",
+  "type": "object",
+  "properties": {
+    "user_email": {
+      "type": "string",
+      "description": "Email linked to the user account"
+    },
+    "full_name": {
+      "type": "string",
+      "description": "Full name of the student"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Phone number"
+    },
+    "roll_number": {
+      "type": "string",
+      "description": "Student ID or roll number"
+    },
+    "photo_url": {
+      "type": "string",
+      "description": "URL of uploaded face photo"
+    },
+    "selected_plan_id": {
+      "type": "string",
+      "description": "ID of the selected membership plan"
+    },
+    "selected_plan_name": {
+      "type": "string",
+      "description": "Name of the selected plan"
+    },
+    "payment_status": {
+      "type": "string",
+      "enum": [
+        "paid",
+        "unpaid",
+        "unpaid_qr_visible"
+      ],
+      "default": "unpaid",
+      "description": "Payment status"
+    },
+    "payment_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Date when payment was last confirmed"
+    },
+    "start_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Date when the membership started"
+    },
+    "plan_expiry": {
+      "type": "string",
+      "format": "date",
+      "description": "Expiry date of the current plan"
+    },
+    "is_active": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether membership is currently active"
+    },
+    "is_paused": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether membership is paused by admin"
+    },
+    "pause_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Date when membership was paused"
+    },
+    "paused_days_accumulated": {
+      "type": "number",
+      "default": 0,
+      "description": "Total days paused so far"
+    },
+    "can_edit_profile": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether student is allowed to edit their profile (admin-granted)"
+    }
+  },
+  "required": [
+    "user_email",
+    "full_name"
+  ]
+}
